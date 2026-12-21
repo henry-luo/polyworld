@@ -8,7 +8,7 @@
   <a href="https://henry-luo.github.io/polyflora/#rose"><img src="docs/images/rose.webp" width="96" alt="Garden rose" title="Garden rose · PolyFlora"></a>
   <a href="https://henry-luo.github.io/polyflora/#queen-agave"><img src="docs/images/queen-agave.webp" width="96" alt="Queen Victoria agave" title="Queen Victoria agave · PolyFlora"></a>
   <a href="https://henry-luo.github.io/polyaqua/#aqua-sea/flame-angel"><img src="docs/images/flame-angel.webp" width="96" alt="Flame angelfish" title="Flame angelfish · PolyAqua"></a>
-  <a href="https://henry-luo.github.io/polyaqua/#aquaria/acropora"><img src="docs/images/acropora.webp" width="96" alt="Blue-tipped Acropora coral" title="Blue-tipped Acropora · PolyAqua"></a>
+  <a href="https://henry-luo.github.io/polyaqua/#habitat/acropora"><img src="docs/images/acropora.webp" width="96" alt="Blue-tipped Acropora coral" title="Blue-tipped Acropora · PolyAqua"></a>
   <a href="https://henry-luo.github.io/polyanimal/#monarch"><img src="docs/images/monarch.webp" width="96" alt="Monarch butterfly" title="Monarch · PolyAnimal"></a>
   <a href="https://henry-luo.github.io/polyanimal/#veiled-chameleon"><img src="docs/images/veiled-chameleon.webp" width="96" alt="Veiled chameleon" title="Veiled chameleon · PolyAnimal"></a>
 </p>
@@ -16,7 +16,7 @@
 <p align="center"><sub>Maple · Jacaranda · Rose · Agave · Angelfish · Acropora · Monarch · Chameleon<br>Click any model to open it in 3D.</sub></p>
 
 <p align="center">
-  <b>4,375</b> models&nbsp;&nbsp;·&nbsp;&nbsp;<b>2,099</b> coming&nbsp;&nbsp;·&nbsp;&nbsp;<b>3,318</b> wiki pages&nbsp;&nbsp;·&nbsp;&nbsp;<b>1,779</b> animated&nbsp;&nbsp;·&nbsp;&nbsp;<b>3</b> levels of detail&nbsp;&nbsp;·&nbsp;&nbsp;<b>MIT</b> licensed
+  <b>4,351</b> models&nbsp;&nbsp;·&nbsp;&nbsp;<b>2,098</b> coming&nbsp;&nbsp;·&nbsp;&nbsp;<b>3,294</b> wiki pages&nbsp;&nbsp;·&nbsp;&nbsp;<b>1,770</b> animated&nbsp;&nbsp;·&nbsp;&nbsp;<b>3</b> levels of detail&nbsp;&nbsp;·&nbsp;&nbsp;<b>MIT</b> licensed
 </p>
 
 PolyWorld aims to become the largest open-source library of procedural 3D models. Every model should be **photorealistic**, **physically and biologically accurate**, **modular**, **highly configurable**, **animated** wherever its subject moves, and **rich in metadata**, down to a wiki page with a photograph of the real thing. Everything is plain files and plain code, so people and AI agents can find, read, change and reuse the models with equal ease.
@@ -43,9 +43,9 @@ Open a viewer in your browser. There is nothing to install.
 |---|---|---:|---:|---|
 | [PolyPlant](https://github.com/henry-luo/polyplant) | Trees, shrubs, grasses, ferns, crops and climbers | 978 | 978 | [Demo](https://henry-luo.github.io/polyplant/) · [Wiki](https://henry-luo.github.io/polyplant/docs/wiki/) · [Landscapes](https://henry-luo.github.io/polyplant/landscapes.html) |
 | [PolyFlora](https://github.com/henry-luo/polyflora) | Flowers, succulents, cacti, orchids, wildflowers, mushrooms, cones and nuts | 1,194 | 1,083 | [Demo](https://henry-luo.github.io/polyflora/) · [Wiki](https://henry-luo.github.io/polyflora/doc/wiki/) · [Gardens](https://henry-luo.github.io/polyflora/garden.html) |
-| [PolyAqua](https://github.com/henry-luo/polyaqua) | Fish, corals, invertebrates, marine mammals, water plants and aquarium scenery | 650 | 650 | [Viewer](https://henry-luo.github.io/polyaqua/) · [Wiki](https://henry-luo.github.io/polyaqua/docs/wiki/) |
+| [PolyAqua](https://github.com/henry-luo/polyaqua) | Fish, corals, invertebrates, marine mammals, water plants and aquarium scenery | 626 | 626 | [Viewer](https://henry-luo.github.io/polyaqua/) · [Wiki](https://henry-luo.github.io/polyaqua/docs/wiki/) |
 | [PolyAnimal](https://github.com/henry-luo/polyanimal) | Insects, arachnids, molluscs, reptiles, amphibians, myriapods and crustaceans, with their life stages | 1,553 | 607 | [Viewer](https://henry-luo.github.io/polyanimal/) · [Wiki](https://henry-luo.github.io/polyanimal/wiki/) |
-| **Total** | | **4,375** | **3,318** | |
+| **Total** | | **4,351** | **3,294** | |
 
 ### PolyPlant
 
@@ -71,10 +71,10 @@ Procedural flowers, cut stems, succulents, cacti, garden plants, wildflowers, or
 
 ### PolyAqua
 
-650 aquatic models, ready to view, animate and download as GLB.
+626 aquatic models, ready to view, animate and download as GLB.
 
-- **436 fish:** 189 freshwater and 255 saltwater, with eight species in both groups. Also 45 invertebrates, 44 corals and sponges, 44 water plants, 12 marine mammals, 48 rocks and pieces of wood, and aquarium equipment, substrate and decorations.
-- **Animated:** 580 models move in the viewer, and 445 of them have a second motion, such as Glide alongside Swim. 487 animals export as an animated GLB.
+- **437 fish:** 190 freshwater and 256 saltwater, with nine species in both groups. Also 45 invertebrates, 37 water plants, 33 corals and sponges, 12 marine mammals, 41 rocks and pieces of wood, amphibians, a reptile, and aquarium equipment, substrate and decorations.
+- **Animated:** 571 models move in the viewer, and 446 of them have a second motion, such as Glide alongside Swim. 488 animals export as an animated GLB.
 - **Three levels:** L0 Full, L1 Game and L2 Mobile. The catalog records triangles, file size, texture memory and SHA-256 for each.
 - **Wiki** with a page for every entry: an article, a facts table, a reference photo, a three-view sheet and the live model.
 
@@ -106,7 +106,7 @@ flowchart LR
 
 ### One catalog
 
-Every PolyWorld model has one entry in a shared catalog, keyed by `project:id`, with its English and scientific names, family, kind and source. The catalog indexes **6,421 models** today. **4,322 are released** in the four public projects. Their own counts add up to 4,375, because some released variants, such as the Flora flowers grown on Plant hosts, share a catalog entry. **2,099 more are coming**, released as they pass review:
+Every PolyWorld model has one entry in a shared catalog, keyed by `project:id`, with its English and scientific names, family, kind and source. The catalog indexes **6,421 models** today. **4,323 are released** in the four public projects. Their own counts add up to 4,351, because some released variants, such as the Flora flowers grown on Plant hosts, share a catalog entry. **2,098 more are coming**, released as they pass review:
 
 | Coming | Models |
 |---|---:|
@@ -114,10 +114,10 @@ Every PolyWorld model has one entry in a shared catalog, keyed by `project:id`, 
 | PolyInterior designs | 600 |
 | PolyGarden decorations and garden specimens | 290 |
 | Rocks, gems, landforms and ground cover | 185 |
-| More aquatic life: river mammals, new marine species and 88 life stages | 162 |
+| More aquatic life: river mammals, new marine species and 88 life stages | 161 |
 | Vehicles and street infrastructure | 150 |
 | Birds and mammals for PolyAnimal | 40 |
-| **Total** | **2,099** |
+| **Total** | **2,098** |
 
 - **One subject, one entry.** A tulip that both Plant and Flora can grow resolves to one entry through aliases. Seeds, placements and levels of detail add no rows.
 - **Parts and variants stay linked.** An acorn is its own model, and it points back to its oak with `part_of`. An alternative geometry names its original with `variant_of`.
