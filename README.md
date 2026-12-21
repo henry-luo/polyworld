@@ -16,7 +16,7 @@
 <p align="center"><sub>Maple · Jacaranda · Rose · Agave · Angelfish · Acropora · Monarch · Chameleon<br>Click any model to open it in 3D.</sub></p>
 
 <p align="center">
-  <b>4,375</b> models&nbsp;&nbsp;·&nbsp;&nbsp;<b>3,318</b> wiki pages&nbsp;&nbsp;·&nbsp;&nbsp;<b>1,779</b> animated&nbsp;&nbsp;·&nbsp;&nbsp;<b>3</b> levels of detail&nbsp;&nbsp;·&nbsp;&nbsp;<b>MIT</b> licensed
+  <b>4,375</b> models&nbsp;&nbsp;·&nbsp;&nbsp;<b>2,099</b> coming&nbsp;&nbsp;·&nbsp;&nbsp;<b>3,318</b> wiki pages&nbsp;&nbsp;·&nbsp;&nbsp;<b>1,779</b> animated&nbsp;&nbsp;·&nbsp;&nbsp;<b>3</b> levels of detail&nbsp;&nbsp;·&nbsp;&nbsp;<b>MIT</b> licensed
 </p>
 
 PolyWorld aims to become the largest open-source library of procedural 3D models. Every model should be **photorealistic**, **physically and biologically accurate**, **modular**, **highly configurable**, **animated** wherever its subject moves, and **rich in metadata**, down to a wiki page with a photograph of the real thing. Everything is plain files and plain code, so people and AI agents can find, read, change and reuse the models with equal ease.
@@ -106,7 +106,18 @@ flowchart LR
 
 ### One catalog
 
-Every PolyWorld model has one entry in a shared catalog, keyed by `project:id`, with its English and scientific names, family, kind and source. The catalog already indexes more than 6,400 models, and the public projects release them as they pass review.
+Every PolyWorld model has one entry in a shared catalog, keyed by `project:id`, with its English and scientific names, family, kind and source. The catalog indexes **6,421 models** today. **4,322 are released** in the four public projects. Their own counts add up to 4,375, because some released variants, such as the Flora flowers grown on Plant hosts, share a catalog entry. **2,099 more are coming**, released as they pass review:
+
+| Coming | Models |
+|---|---:|
+| More plants for PolyPlant and PolyFlora: palms, conifers, eucalypts, herbs, bamboos, mosses, lichens, and aquatic and marsh plants | 672 |
+| PolyInterior designs | 600 |
+| PolyGarden decorations and garden specimens | 290 |
+| Rocks, gems, landforms and ground cover | 185 |
+| More aquatic life: river mammals, new marine species and 88 life stages | 162 |
+| Vehicles and street infrastructure | 150 |
+| Birds and mammals for PolyAnimal | 40 |
+| **Total** | **2,099** |
 
 - **One subject, one entry.** A tulip that both Plant and Flora can grow resolves to one entry through aliases. Seeds, placements and levels of detail add no rows.
 - **Parts and variants stay linked.** An acorn is its own model, and it points back to its oak with `part_of`. An alternative geometry names its original with `variant_of`.
