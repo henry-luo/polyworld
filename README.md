@@ -16,7 +16,7 @@
 <p align="center"><sub>Maple · Jacaranda · Rose · Agave · Angelfish · Acropora · Monarch · Chameleon<br>Click any model to open it in 3D.</sub></p>
 
 <p align="center">
-  <b>4,351</b> models&nbsp;&nbsp;·&nbsp;&nbsp;<b>2,098</b> coming&nbsp;&nbsp;·&nbsp;&nbsp;<b>3,294</b> wiki pages&nbsp;&nbsp;·&nbsp;&nbsp;<b>1,770</b> animated&nbsp;&nbsp;·&nbsp;&nbsp;<b>3</b> levels of detail&nbsp;&nbsp;·&nbsp;&nbsp;<b>MIT</b> licensed
+  <b>4,934</b> models&nbsp;&nbsp;·&nbsp;&nbsp;<b>1,515</b> coming&nbsp;&nbsp;·&nbsp;&nbsp;<b>3,877</b> wiki pages&nbsp;&nbsp;·&nbsp;&nbsp;<b>1,770</b> animated&nbsp;&nbsp;·&nbsp;&nbsp;<b>3</b> levels of detail&nbsp;&nbsp;·&nbsp;&nbsp;<b>MIT</b> licensed
 </p>
 
 PolyWorld aims to become the largest open-source library of procedural 3D models. Every model should be **photorealistic**, **physically and biologically accurate**, **modular**, **highly configurable**, **animated** wherever its subject moves, and **rich in metadata**, down to a wiki page with a photograph of the real thing. Everything is plain files and plain code, so people and AI agents can find, read, change and reuse the models with equal ease.
@@ -41,29 +41,30 @@ Open a viewer in your browser. There is nothing to install.
 
 | Project | Subjects | Models | Wiki pages | Explore |
 |---|---|---:|---:|---|
-| [PolyPlant](https://github.com/henry-luo/polyplant) | Trees, shrubs, grasses, ferns, crops and climbers | 978 | 978 | [Demo](https://henry-luo.github.io/polyplant/) · [Wiki](https://henry-luo.github.io/polyplant/docs/wiki/) · [Landscapes](https://henry-luo.github.io/polyplant/landscapes.html) |
-| [PolyFlora](https://github.com/henry-luo/polyflora) | Flowers, succulents, cacti, orchids, wildflowers, mushrooms, cones and nuts | 1,194 | 1,083 | [Demo](https://henry-luo.github.io/polyflora/) · [Wiki](https://henry-luo.github.io/polyflora/doc/wiki/) · [Gardens](https://henry-luo.github.io/polyflora/garden.html) |
+| [PolyPlant](https://github.com/henry-luo/polyplant) | Trees, shrubs, grasses, ferns, crops, climbers, mosses and other plants | 1,549 | 1,549 | [Demo](https://henry-luo.github.io/polyplant/) · [Wiki](https://henry-luo.github.io/polyplant/docs/wiki/) · [Landscapes](https://henry-luo.github.io/polyplant/landscapes.html) |
+| [PolyFlora](https://github.com/henry-luo/polyflora) | Flowers, succulents, cacti, orchids, wildflowers, mushrooms, cones and nuts | 1,206 | 1,095 | [Demo](https://henry-luo.github.io/polyflora/) · [Wiki](https://henry-luo.github.io/polyflora/doc/wiki/) · [Gardens](https://henry-luo.github.io/polyflora/garden.html) |
 | [PolyAqua](https://github.com/henry-luo/polyaqua) | Fish, corals, invertebrates, marine mammals, water plants and aquarium scenery | 626 | 626 | [Viewer](https://henry-luo.github.io/polyaqua/) · [Wiki](https://henry-luo.github.io/polyaqua/docs/wiki/) |
 | [PolyAnimal](https://github.com/henry-luo/polyanimal) | Insects, arachnids, molluscs, reptiles, amphibians, myriapods and crustaceans, with their life stages | 1,553 | 607 | [Viewer](https://henry-luo.github.io/polyanimal/) · [Wiki](https://henry-luo.github.io/polyanimal/wiki/) |
-| **Total** | | **4,351** | **3,294** | |
+| **Total** | | **4,934** | **3,877** | |
 
 ### PolyPlant
 
-Procedural trees, shrubs, grasses, ferns, crops and climbers, grown in your browser. Pick a preset, edit its recipe, orbit the result and export it as glTF.
+Grow palms, conifers, eucalypts, herbs, mosses and aquatic plants in your browser. Pick a preset, edit its recipe, orbit the result and export it as glTF.
 
-- **978 presets:** 477 trees, 272 shrubs, 138 grasses, 61 crops, 24 ferns and 6 climbers. They include all 54 Kitchen Garden crops, from carrot and soybean to taro and okra, with their flowers, fruit, pods and storage roots.
-- **Painted surfaces:** each specimen paints its own base color, normal and ORM maps for bark and leaves.
+- PolyPlant now includes **all 1,549 presets** across [20 plant types](https://github.com/henry-luo/polyplant#the-plant-library). There are 773 trees, 298 shrubs, 139 grasses, 120 crops, 24 ferns, 19 climbers and 176 presets across 14 other types.
+- The **54 Kitchen Garden crops** grow flowers, fruit, pods and storage roots.
+- **SeedThree** adds Athel Tamarisk, Common Lime, London Plane, Walnut and the forked shrub Blackbrush. These five use stored bark and foliage maps. TreeGen paints its surfaces as it grows.
 - **Four levels:** L0 Full, L1 Game, L2 Mobile and an L3 billboard captured from L0.
 - **Three landscapes** to explore in 3D: a tropical lagoon, lakeside wildflowers and an autumn trail.
-- **Species wiki** with a page for every preset, 971 of them with a reference photo.
-- **More to come:** Plant's full catalog holds 1,544 presets. Palms, conifers, eucalypts and others join PolyPlant as their routes are ported.
+- The **species wiki** has 1,549 pages with live models. Of those, 983 have species notes and 971 have reference photos.
 
 ### PolyFlora
 
 Procedural flowers, cut stems, succulents, cacti, garden plants, wildflowers, orchids and other epiphytes, and mushrooms. Leaves, flowers, buds and fruit are fitted so that no two organs intersect.
 
-- **1,083 presets in 137 botanical families**, plus **111 cones and nuts**: 47 conifer cones and 64 nuts and acorns, twelve of which open in cutaway.
-- **Life stages:** switch between Bud, Bloom, Fruit and Wither. The plant regrows from the same seed.
+- **1,095 presets in 137 botanical families**, plus **111 cones and nuts**: 47 conifer cones and 64 nuts and acorns, twelve of which open in cutaway.
+- **Floraison** adds 12 editable flowers and clusters. Change individual whorls, colors and the branching pattern.
+- **Life stages:** on whole plants, switch between Bud, Bloom, Fruit and Wither. The plant regrows from the same seed.
 - **Cut flowers** come as a single stem, a bunch or a dried bunch. Cultivar tints recolor petals and bracts.
 - **Plant-hosted species:** 26 presets, among them cherry, magnolia, hydrangea and king protea, grow Flora's flowers and fruit on a whole plant from Plant.
 - **Three garden demos** planted from 26 bedding forms: a fence border, a driveway island and a rose walk.
@@ -106,18 +107,20 @@ flowchart LR
 
 ### One catalog
 
-Every PolyWorld model has one entry in a shared catalog, keyed by `project:id`, with its English and scientific names, family, kind and source. The catalog indexes **6,421 models** today. **4,323 are released** in the four public projects. Their own counts add up to 4,351, because some released variants, such as the Flora flowers grown on Plant hosts, share a catalog entry. **2,098 more are coming**, released as they pass review:
+Every PolyWorld model has one entry in a shared catalog, keyed by `project:id`, with its English and scientific names, family, kind and source. The four public libraries list **4,934 models** covering **4,906 distinct entries** in the shared catalog. The difference comes from 26 PolyFlora presets that share entries with their PolyPlant hosts and two pairs of PolyAqua models that share entries for the blue mussel and great scallop.
 
-| Coming | Models |
+Of the **6,421 catalog entries**, **1,515** remain outside the standalone libraries. Some already appear in demos, including PolyFlora’s bedding plants and PolyPlant’s Lakeside hiker.
+
+| Outside the standalone libraries | Catalog entries |
 |---|---:|
-| More plants for PolyPlant and PolyFlora: palms, conifers, eucalypts, herbs, bamboos, mosses, lichens, and aquatic and marsh plants | 672 |
 | PolyInterior designs | 600 |
 | PolyGarden decorations and garden specimens | 290 |
 | Rocks, gems, landforms and ground cover | 185 |
 | More aquatic life: river mammals, new marine species and 88 life stages | 161 |
 | Vehicles and street infrastructure | 150 |
+| Legacy plants (51), bedding forms (26), ground presets (9), Flora variants (2) and the Lakeside hiker (1) | 89 |
 | Birds and mammals for PolyAnimal | 40 |
-| **Total** | **2,098** |
+| **Total** | **1,515** |
 
 - **One subject, one entry.** A tulip that both Plant and Flora can grow resolves to one entry through aliases. Seeds, placements and levels of detail add no rows.
 - **Parts and variants stay linked.** An acorn is its own model, and it points back to its oak with `part_of`. An alternative geometry names its original with `variant_of`.
@@ -182,6 +185,15 @@ A model ships after two kinds of review: automatic checks that measure it, and a
 ### PolyGarden
 
 Design 3D gardens and walk through them. Plant PolyPlant and PolyFlora species in beds spaced by their mature size, lay out rock gardens with river, scree and cliff brushes, and decorate them from nearly 300 garden pieces: pots and vases, baskets, stands, figurines, wind spinners, bonsai pots and bronze pots, each with its own finishes.
+
+**TODO** — bring over 18 [Vegetation](https://github.com/yomotsu/vegetation/tree/aade61cb2eec00aa8297df683ebe2cd10d085504) presets with their palettes, wind weights, colliders and three levels of detail. These are included in the 51 legacy plants above.
+
+| Group | Presets |
+|---|---|
+| Trees (6) | Broadleaf, Pine, Fir, Willow, Bamboo, Bamboo Shoot |
+| Plants (2) | Bush, Grass |
+| Flowers (7) | Allium, Daisy, Tulip, Poppy, Bluebell, Calla, Primrose |
+| Crops (3) | Cabbage, Pumpkin, Carrot |
 
 ### PolyInterior
 
